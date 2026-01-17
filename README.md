@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Analyse des Finances Publiques du Cameroun par NLP
 ## Projet ISSEA Yaoundé - Deep Learning pour l'Audit Budgétaire
 
@@ -119,3 +120,7 @@ Projet réalisé pour l'ISSEA Yaoundé dans le cadre de l'analyse des finances p
 
 ### 📄 Licence
 Projet académique - ISSEA 2025
+=======
+# Auditeur_Lois_de_Finance_Strategie_Nationale
+Ce projet révolutionnaire utilise l'Intelligence Artificielle (Deep Learning) pour automatiser l'analyse des Lois de Finances du Cameroun
+>>>>>>> 126c46267cde07ebf6339e5c94fdc7c917126540
